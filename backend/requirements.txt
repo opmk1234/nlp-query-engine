@@ -1,0 +1,7 @@
+sentence-transformers
+python-docx
+fastapi
+uvicorn
+sqlalchemy
+pymupdf
+tf-keras

@@ -1,0 +1,4 @@
+Company Bonus Policy:
+All employees with salary above 50000 are eligible for a yearly bonus of 10%.
+Employees in the HR department get one extra day off every month.
+Engineering department employees may work from home twice a week.
